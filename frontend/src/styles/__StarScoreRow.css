@@ -1,0 +1,11 @@
+.account-stars-row {
+    display: flex;
+    font-size: 1.5rem;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.account-score {
+    font-size: 0.9rem;
+    font-weight: 500;
+}

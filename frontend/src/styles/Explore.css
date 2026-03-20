@@ -1,0 +1,213 @@
+.picture-size {
+    height: 10rem;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Heading */
+.heading {
+    background-color: var(--color-6);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+
+    padding: 1.5rem 0rem;
+    margin-top: 2rem;
+}
+
+.heading .heading-title {
+    position: relative;
+    z-index: 1;
+}
+
+.heading .heading-title::after {
+    content: '';
+    position: absolute;
+    width: 140%;
+    height: 1rem;
+    left: -20%;
+    bottom: -0.2rem;
+    background-color: var(--color-5);
+    z-index: -1;
+}
+
+.heading .heading-subtitle {
+    margin-top: 2rem;
+    text-align: center;
+    width: 80%;
+}
+
+.heading .heading-search {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    position: relative;
+    width: 40rem;
+    margin: auto;
+}
+
+.heading-search .search-box {
+    flex: 1;
+    outline: none;
+    padding: 0.8rem 1rem;
+    border-radius: 30px;
+    border: solid 1px var(--border-light-gray);
+    box-shadow: 0px 2px 2px var(--box-shadow-color);
+}
+
+.heading-search .search-box::-webkit-search-cancel-button {
+    display: none;
+}
+
+.heading-search .search-box::placeholder {
+    transform: translateY(0.1rem);
+}
+
+.heading-search .bi-search {
+    position: absolute;
+    right: 1rem;
+    cursor: pointer;
+
+}
+
+.heading-search .bi-search:hover {
+    scale: 1.1;
+}
+
+/* Ranking */
+.ranking {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.ranking h2 {
+    position: relative;
+    z-index: 1;
+}
+
+.ranking h2::after {
+    content: '';
+    position: absolute;
+    width: 140%;
+    height: 1rem;
+    left: -20%;
+    bottom: -0.2rem;
+    background-color: var(--color-5);
+
+    z-index: -1;
+}
+
+.weekly,
+.monthly {
+    width: 50rem;
+}
+
+.sub-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* food container */
+.food-container {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.food {
+    background-color: var(--color-4);
+    border-radius: 30px;
+    width: 100%;
+    height: 21rem;
+
+    cursor: pointer;
+}
+
+.food img {
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+
+.food-describe {
+    padding: 0rem 1rem;
+    margin-top: 0.5rem;
+
+    display: flex;
+    height: 10rem;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.food-detail p {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.food-creator,
+.rating p {
+    color: var(--word-light-gray);
+    font-size: 0.9rem;
+}
+
+.rating i {
+    font-size: 1.2rem;
+    margin-right: 1rem;
+}
+
+.save-button {
+    margin: 0rem auto;
+    margin-bottom: 0.5rem;
+
+    width: 50%;
+    padding: 0.5rem 0rem;
+    background-color: white;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0px 2px 0px var(--box-shadow-color);
+
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.save-button .bi-bookmark {
+    margin-right: 5px;
+}
+
+.save-button:hover {
+    background-color: var(--color-5);
+    color: white;
+}
+
+.save-button.saved {
+    background-color: #F7B787;
+}
+
+
+/* see more */
+.see-more-button {
+    padding: 0.5rem 1rem;
+    margin-top: -1rem;
+    background-color: white;
+    color: var(--color-1);
+    font-weight: bold;
+    border: solid 2px var(--color-1);
+    border-radius: 30px;
+
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.see-more-button:hover {
+    background-color: var(--color-1);
+    color: white;
+}

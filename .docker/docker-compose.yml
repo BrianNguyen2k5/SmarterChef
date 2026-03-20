@@ -1,0 +1,46 @@
+services:
+  frontend:
+    build:
+      context: ../frontend
+      dockerfile: ../.docker/FE.dockerfile
+      target: ${TARGET:-dev}   # <== target sẽ thay bằng dev hoặc prod
+    container_name: frontend
+    volumes:
+      - ../frontend:/app
+      - ../frontend/node_modules:/app/node_modules
+    environment:
+      - NODE_ENV=${TARGET:-dev}
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+  backend:
+    build:
+      context: ../backend
+      dockerfile: ../.docker/BE.dockerfile
+      target: ${TARGET:-dev}
+    container_name: backend
+    volumes:
+      - ../backend:/app
+      - /app/node_modules
+    environment:
+      - PORT=4000
+      - NODE_ENV=${TARGET:-dev}
+      - DATABASE_URL=postgresql://postgres:postgres@database:5432/postgres
+    ports:
+      - "4000:4000"
+    depends_on:
+      - database
+
+  database:
+    image: postgres:15
+    container_name: postgres
+    environment:
+    - POSTGRES_USER=postgres
+    - POSTGRES_PASSWORD=postgres
+    - POSTGRES_DB=postgres
+    volumes:
+      - ../database/postgres-data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"

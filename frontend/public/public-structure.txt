@@ -1,0 +1,20 @@
+.
+├── Food1.webp
+├── Food2.webp
+├── Food3.webp
+├── Food4.webp
+├── Food5.webp
+├── Food6.webp
+├── Food62.png
+├── Food63.png
+├── FoodOther2.png
+├── FoodOther11.png
+├── FoodOther12.png
+├── FoodOther13.png
+├── FoodSnap.png
+├── FoodSorbet.png
+├── LogoChefColor1.png
+├── LogoChefColor2.png
+├── public-structure.txt
+
+1 directory, 17 files

@@ -1,0 +1,41 @@
+[
+    {
+        "key": 1,
+        "author": "Khanh Chung",
+        "title": "Does anyone know this food and its recipe? Do we have it in here?",
+        "date": "29/08/2025",
+        "image": ["/FoodSnap.png"],
+        "liked": 12,
+        "comments": 4,
+        "comments-list": [
+            {
+                "user": "Brian Nguyen",
+                "content": "Yes! I saw it. Link...",
+                "date": "29/08/2025",
+                "image": [],
+                "liked": 2,
+                "reply": 0
+            }
+        ]
+    },
+
+    {
+        "key": 2,
+        "author": "Alice Johnson",
+        "title": "Looking for a good vegan recipe",
+        "date": "30/08/2025",
+        "image": ["/FoodSorbet.png"],
+        "liked": 8,
+        "comments": 2,
+        "comments-list": [
+            {
+                "user": "David Smith",
+                "content": "Try this one: Link...",
+                "date": "30/08/2025",
+                "image": [],
+                "liked": 1,
+                "reply": 0
+            }
+        ]
+    }
+]

@@ -1,0 +1,579 @@
+:root {
+    --height-header: 4rem;
+    --green-other-food: #F5F6EA;
+}
+
+.page-container {
+    min-height: 100vh;
+    background-color: var(--background);
+}
+
+/*----------------------------------------------------------------------------*/
+/*----------------------------------------------------------------------------*/
+/* Content */
+#content {
+    margin-top: var(--height-header);
+    max-width: 950px;
+    margin: 0 auto;
+    /*dùng để căn giữa block với width | max-width < 100%*/
+}
+
+/* Food Detail Header */
+.food-detail-header {
+    text-align: center;
+    margin-top: 45px;
+    margin-bottom: 30px;
+}
+
+.food-detail-header .food-detail-title {
+    color: var(--foreground);
+    vertical-align: middle;
+
+    font: 700 24px/100% 'Josefin Sans';
+
+    margin-bottom: -12px;
+}
+
+.food-detail-header .orange-decoration {
+    width: 300px;
+    height: 18px;
+    background-color: var(--color-5);
+    margin: 0 auto;
+}
+
+/*----------------------------------------------------------------------------*/
+/* Mô tả tổng quan món ăn */
+.main-food-wrapper {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.main-food-card-wrapper {
+    position: relative;
+    z-index: 1;
+
+    height: 480px;
+    margin-bottom: 50px;
+}
+
+/* Green background decoration dưới main-food-card */
+.green-decoration {
+    content: '';
+    position: absolute;
+    z-index: -2;
+    top: 50px;
+    /*Bắt đầu từ 1/2 chiều cao main-food-card (450/2 = 225px)*/
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100vw - 20px);
+    /*trừ độ của của scrollbar thanh cuộn dọc*/
+    height: 380px;
+    background-color: var(--color-1);
+}
+
+.main-food-card {
+    display: flex;
+    gap: 40px;
+    /* align-items: stretch; */
+
+    height: 100%;
+    padding: 30px 40px;
+
+    background-color: var(--background);
+    border: 2px solid var(--border-light-gray);
+    box-shadow: 2px 2px 0 0.5px #00000040;
+}
+
+.main-food-card .food-info {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+}
+
+.food-info .food-text {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.food-info .food-text-title {
+    color: var(--foreground);
+    font: 700 22px/100% 'Josefin Sans';
+}
+
+.food-info .food-text-author,
+.food-info .food-text-date,
+.food-info .food-description {
+    font: 400 16px/30px 'Josefin Sans';
+}
+
+.food-info .food-text-author {
+    color: var(--word-light-gray);
+}
+
+.food-info .food-text-author,
+.food-info .food-text-date {
+    color: var(--word-light-gray);
+}
+
+.food-info .text-top {
+    margin-bottom: 16px;
+}
+
+.food-info .food-description {
+    color: var(--foreground);
+    margin-bottom: 20px;
+}
+
+/*chung cho 2 chỗ*/
+.details-rating {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+    margin-top: auto;
+}
+
+.details-rating .details-rating-stars {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.details-rating-stars .stars-icon {
+    font-size: 20px;
+}
+
+.details-rating .details-rating-number {
+    font: 400 18px/100% 'Josefin Sans';
+
+    /*căn giữa chữ 4.5 theo chiều dọc vì kích thước ngôi sao và chữ không giống nhau*/
+    display: flex;
+    align-items: center;
+}
+
+.details-rating .details-rating-count {
+    color: var(--word-light-gray);
+    font: 400 14px/100% 'Josefin Sans';
+}
+
+.main-food-card .food-image {
+    flex: 1;
+    /* dùng flex để chỉnh ảnh*/
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+    height: 100%;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.main-food-card .food-image .food-image-src {
+    /* display: block; */
+    max-width: 400px;
+    height: 400px;
+    /* object-fit: cotain; */
+    border-radius: 30px;
+}
+
+/*----------------------------------------------------------------------------*/
+/* Hình ảnh chi tiết cho món ăn */
+.food-block {
+    background-color: var(--background);
+    overflow: hidden;
+    border: 1px solid var(--border-light-gray);
+    box-shadow: 0px 4px 0px 0px #00000040;
+    margin-bottom: 50px;
+    ;
+}
+
+.food-block .green-bar {
+    height: 20px;
+    background-color: var(--color-1);
+}
+
+.food-block .food-images {
+    display: flex;
+    /* gap: 30px; */
+    justify-content: space-evenly;
+    padding: 20px 10px;
+}
+
+.food-block .food-image {
+    flex: 1;
+    height: 285px;
+    max-width: 285px;
+}
+
+.food-block .food-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+}
+
+.food-info .food-meta {
+    font: 400 16px/30px 'Josefin Sans';
+    color: var(--foreground);
+}
+
+.food-block .food-meta strong {
+    font: 700 16px/30px 'Josefin Sans';
+}
+
+.food-block .food-actions {
+    display: flex;
+    gap: 20px;
+}
+
+.food-info-btn {
+    width: 136px;
+    height: 44px;
+
+    border-radius: 20px;
+    box-shadow: 0px 2px 0px 0px #00000033;
+
+    cursor: pointer;
+
+    font: 400 16px/100% 'Josefin Sans';
+}
+
+.comment-btn,
+.save-btn:hover {
+    background-color: var(--color-5);
+    color: var(--background);
+    border: Mixed solid var(--border-light-gray);
+}
+
+.save-btn {
+    background-color: var(--background);
+    color: var(--foreground);
+    border: 1px solid var(--border-light-gray);
+}
+
+.save-btn.saved {
+    background-color: #F7B787;
+    color: white;
+    border: none;
+}
+
+.food-block hr {
+    border: none;
+    border-top: 1px solid #ccc;
+}
+
+/*----------------------------------------------------------------------------*/
+/* Công thức, hướng dẫn các bước chi tiết cho món ăn */
+.recipe-content {
+    display: grid;
+    grid-template-columns: 4fr 6fr;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+/* Khung chung */
+.recipe-content .ingredients-section {
+    background-color: var(--color-1);
+    border: 1px solid #BBBBBB;
+    border-radius: 30px;
+    box-shadow: 0px 4px 0px 0px #00000040;
+    overflow: hidden;
+}
+
+.recipe-content .cooking-steps {
+    background-color: #fff;
+    border: 1px solid #BBBBBB;
+    border-radius: 30px;
+    box-shadow: 0px 4px 0px 0px #00000040;
+    overflow: hidden;
+}
+
+/* Tiêu đề */
+.recipe-content .ingredients-section .ingredient-title,
+.recipe-content .cooking-steps .cooking-step-title {
+    padding: 20px;
+
+    font: 700 22px/30px 'Josefin Sans';
+
+    text-align: center;
+    margin-top: 10px;
+    /* margin-bottom: 10px; */
+}
+
+.recipe-content .ingredients-section .ingredient-title {
+    color: white;
+}
+
+.recipe-content .cooking-steps .cooking-step-title {
+    color: #000;
+}
+
+/* Chữ list */
+.recipe-content .ingredients-section .ingredients-list {
+    list-style: decimal;
+    margin: 0 30px 20px 50px;
+    color: white;
+}
+
+.recipe-content .ingredients-list li {
+    padding: 10px 0;
+
+    font: 400 16px/30px 'Josefin Sans';
+}
+
+.recipe-content .ingredients-list li:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.recipe-content .cooking-steps .steps-list {
+    padding: 0 30px 20px 30px;
+    margin: 0;
+}
+
+.recipe-content .steps-list .step {
+    margin-bottom: 20px;
+}
+
+.recipe-content .steps-list .step:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.recipe-content .step .step-number {
+    color: #000;
+    margin-bottom: 8px;
+
+    /* chữ */
+    font: 700 16px/30px 'Josefin Sans';
+}
+
+.recipe-content .step .step-desc {
+    font: 400 16px/30px 'Josefin Sans';
+}
+
+/*----------------------------------------------------------------------------*/
+/* Comments Section */
+.comments-section {
+    background-color: var(--background);
+    margin-bottom: 50px;
+}
+
+.comments-section h3 {
+    font: 700 24px/100% 'Josefin Sans';
+
+}
+
+.comments-section .orange-decoration {
+    display: flex;
+
+    width: 260px;
+    height: 16px;
+    background-color: var(--color-5);
+    margin: 0;
+    margin-top: -10px;
+
+    margin-bottom: 20px;
+}
+
+.comments-section h4 {
+    font: 400 16px/100% 'Josefin Sans';
+
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+/* Container chính - tỉ lệ 8:3 */
+.comments-section .Comment-container {
+    display: grid;
+    grid-template-columns: 8fr 3fr;
+    gap: 30px;
+
+    margin-bottom: 30px;
+    /*khoảng cách với see more*/
+}
+
+/* Phần comment-text chiếm 8 phần */
+/* .comment-text {
+} */
+.comments-section .Comment-container .comment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    border: 1px solid var(--border-light-gray);
+    background-color: var(--background);
+
+    margin-bottom: 30px;
+}
+
+.comments-section .comment-form .comment-input-section {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.comment-form .comment-input-section .comment-input {
+    flex: 1;
+    border: none;
+    font-size: 16px;
+    outline: none;
+}
+
+.comment-form .comment-input-section .comment-input-btn {
+    border: none;
+    background-color: var(--background);
+}
+
+.comment-form .comment-input-section .comment-input-sent {
+    /*mũi tên gửi đi*/
+    font-size: 18px;
+    color: var(--word-light-gray);
+    cursor: pointer;
+}
+
+.comment-form .comment-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.comment-form .comment-options .input-icons,
+.comment-form .comment-options .details-rating-section {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.comment-icon {
+    font-size: 22px;
+    color: var(--word-light-gray);
+    cursor: pointer;
+}
+
+.comment-options .text-details-rating {
+    color: var(--word-light-gray);
+    font: 400 16px/100% 'Josefin Sans';
+}
+
+.comment-options .star-details-rating {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.star-details-rating .star-icon {
+    color: var(--word-light-gray);
+}
+
+.clickable-star {
+    font-size: 18px;
+    margin: 0 2px;
+    transition: color 0.2s ease;
+    cursor: pointer;
+}
+
+/* .clickable-star:hover {
+    color: black;
+} */
+
+/* Phần overall-details-rating chiếm 3 phần */
+.comments-section .overall-details-rating {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    height: fit-content;
+    overflow: hidden;
+    padding: 20px;
+
+    background-color: var(--background);
+    border: 1px solid var(--border-light-gray);
+}
+
+/* Thanh xanh ở trên */
+.comments-section .overall-details-rating::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 16px;
+    background-color: var(--color-1);
+    z-index: 1;
+}
+
+.comments-section .overall-details-rating .overtall-details-title {
+    margin: 10px 0 10px 0;
+
+    font-size: 18px;
+    color: var(--word-light-gray);
+}
+
+/* Hình ngôi sao giống trong main-food-card */
+
+.comments-section .comment-list {
+    margin-bottom: 0;
+}
+
+.comments-section .comment-list .comment {
+    padding: 15px 0;
+    border-bottom: 1px solid var(--word-light-gray);
+}
+
+.comments-section .comment-list .comment:last-child {
+    border-bottom: none;
+}
+
+.comment-list .comment-sort {
+    color: var(--color-1);
+    font: 700 17px/100% 'Josefin Sans';
+
+    display: flex;
+    gap: 5px;
+}
+
+.comment-list .comment .comment-author {
+    color: var(--foreground);
+    font: 700 16px/100% 'Josefin Sans';
+}
+
+.comment-list .comment .comment-name {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.comment-list .comment .comment-star {
+    margin-left: 4px;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.comment-list .comment-star .comment-star-icon,
+.comment-list .comment-star .text_star {
+    font-size: 16px;
+    /* Điều chỉnh size icon cho phù hợp với text */
+}
+
+.comment-list .comment-time {
+    color: var(--word-light-gray);
+    font: 400 14px/100% 'Josefin Sans';
+}
+
+.comment-list .comment .comment-desc {
+    margin-top: 8px;
+
+    color: var(--word-light-gray);
+    font: 400 16px/20px 'Josefin Sans';
+
+    margin-left: 50px;
+}

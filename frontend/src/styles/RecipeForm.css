@@ -1,0 +1,218 @@
+/* Recipe Form Card */
+.RecipeForm {
+    background: white;
+}
+
+.RecipeForm-your {
+    background: white;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 280px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.RecipeForm-your:hover {
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(210, 209, 209, 0.15);
+}
+
+
+.RecipeForm-imageContainer {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.RecipeForm-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.RecipeForm-content {
+    padding: 1.5rem;
+}
+
+.RecipeForm-recipeName {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #333;
+    margin: 0 0 0.5rem 0;
+    line-height: 1.3;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.RecipeForm-recipeAuthor {
+    font-size: 1.15rem;
+    color: #666;
+    margin: 0 0 0.75rem 0;
+    font-weight: 400;
+}
+
+.RecipeForm-rating {
+    margin-bottom: 1rem;
+}
+
+.RecipeForm-stars {
+    display: flex;
+    align-items: center;
+    gap: 0.125rem;
+    margin-bottom: 0.25rem;
+}
+
+.star {
+    font-size: 2.75rem;
+    color: #FFD700;
+}
+
+.star.full {
+    color: #FFD700;
+}
+
+.star.half {
+    color: #FFD700;
+}
+
+.star.empty {
+    color: #E0E0E0;
+}
+
+.RecipeForm-ratingNumber {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #333;
+    margin-left: 0.5rem;
+}
+
+.RecipeForm-numberRating {
+    font-size: 1.1rem;
+    color: #666;
+    margin: 0;
+    font-weight: 400;
+}
+
+.RecipeForm-saveButton {
+    width: 40%;
+    background: white;
+
+    border: 2px solid #4CAF50;
+    color: #4CAF50;
+
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    margin: 0 auto;
+
+    font-size: 1.25rem;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.RecipeForm-saveButton:hover {
+    background: #4CAF50;
+    color: white;
+}
+
+/* Recipe Form for Community Other Section */
+.RecipeForm-other {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+/* Small card layout: image left, content right */
+.other-recipe-card.small-card .RecipeForm-other {
+    flex-direction: row;
+}
+
+.other-recipe-card.small-card .RecipeForm-imageContainer {
+    width: 40%;
+    min-width: 120px;
+    height: 120px;
+    flex-shrink: 0;
+}
+
+.other-recipe-card.small-card .RecipeForm-content {
+    flex: 1;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.other-recipe-card.small-card .RecipeForm-recipeName {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0 0 0.5rem 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.other-recipe-card.small-card .RecipeForm-recipeAuthor {
+    font-size: 0.9rem;
+    color: #666;
+    margin: 0 0 0.5rem 0;
+}
+
+.other-recipe-card.small-card .RecipeForm-description {
+    font-size: 0.85rem;
+    color: #888;
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Large card layout: vertical */
+.other-recipe-card.large-card .RecipeForm-other {
+    flex-direction: column;
+}
+
+.other-recipe-card.large-card .RecipeForm-imageContainer {
+    width: 100%;
+    height: 200px;
+}
+
+.other-recipe-card.large-card .RecipeForm-content {
+    padding: 1.5rem;
+}
+
+.other-recipe-card.large-card .RecipeForm-recipeName {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin: 0 0 0.5rem 0;
+}
+
+.other-recipe-card.large-card .RecipeForm-recipeAuthor {
+    font-size: 1rem;
+    color: #666;
+    margin: 0 0 0.75rem 0;
+}
+
+.other-recipe-card.large-card .RecipeForm-description {
+    font-size: 0.95rem;
+    color: #888;
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}

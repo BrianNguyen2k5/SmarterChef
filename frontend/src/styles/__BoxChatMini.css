@@ -1,0 +1,227 @@
+.chat-icon {
+  width: 45px;
+  height: 45px;
+
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 10;
+
+  background: var(--Color3, #FDFFF3);
+  border: 2px solid #BBBBBB;
+  border-radius: 50%;
+
+  cursor: pointer;
+ 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.chat-icon .icon-comment {
+  font-size: 24px;
+  transform: rotateY(180deg);
+}
+
+.chat-widget {
+  width: 340px;
+  height: 480px;
+
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+ 
+  background: var(--background);
+  border: 2px solid var(--border-light-gray);
+  border-radius: 20px;
+
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 10;
+
+  /*thêm vào cho nổi hơn*/
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+.chat-header {
+  width: 100%;
+  height: 55px;
+  background: var(--color-1);
+  
+  padding-left: 30px;
+  position: relative;
+
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+
+  border-image-source: linear-gradient(0deg, #BBBBBB, #BBBBBB),
+  linear-gradient(0deg, #BBBBBB, #BBBBBB);
+  border-width: 2px, 2px, 1px, 2px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-logo span {
+  font: 700 18px/100% 'Josefin Sans';
+  color: var(--background);
+}
+
+.header-logo img {
+  width: 28px;
+  height: auto;
+}
+
+.header-close-btn {
+  background: none;
+  border: none;
+
+  color: var(--background);
+  font: 700 22px/30px 'Poppins';
+  cursor: pointer;
+}
+
+/* BODY BOX CHAT MINI */
+.chat-body {
+  background: var(--background);
+  height: calc(100% - 60px);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 0 16px 0;
+}
+
+
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 24px 32px 0 32px;
+  font-size: 16px;
+  font-family: 'Josefin Sans', sans-serif;
+
+  word-wrap:break-word; /*xuống dòng nếu tràn hàng ngang*/
+}
+
+.botMsg { /*tin nhắn nhận được*/
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  color: #000;
+  font-size: 16px;
+
+  word-wrap: break-word; /*xuống dòng nếu tràn hàng ngang*/
+  max-width: 100%;
+}
+
+.botMsg .dot { /*dấu chấm đầu câu*/
+  font-size: 18px;
+  line-height: 1;
+  color: #000;
+  margin-right: 4px;
+  margin-top: -2px;
+}
+
+.userMsg { /*tin nhắn gửi */
+  background: #DFF9D9;
+  color: #222;
+  border-radius: 18px;
+  padding: 12px 18px;
+  max-width: 70%;
+  margin-left: auto;
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-family: 'Josefin Sans', sans-serif;
+  text-align: left;
+
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.userMsgImage {
+  background: none;
+  padding: 0;
+}
+
+.image-placeholder {
+  width: 220px;
+  height: 120px;
+  background: #D9D9D9;
+  border-radius: 10px;
+  margin: 8px 0 8px auto;
+  text-align: center;
+}
+
+/* FOOTER BOX CHAT MINI */
+.chat-input-wrapper {
+  background: var(--background);
+  border-radius: 20px;
+  border: 1px solid #DDDDDD;
+  padding: 12px 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+
+  margin: 0 18px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.chat-input-wrapper input {
+  border: none;
+  outline: none;
+  font-size: 16px;
+  font-family: 'Josefin Sans', sans-serif;
+  flex: 1;
+  background: transparent;
+}
+
+.chat-input-wrapper .input-nav {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.chat-input-wrapper .input-icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.chat-input-wrapper .input-icons>.toolbar-icon {
+  color: var(--word-light-gray);
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+
+  /**/
+  display: flex;
+  align-items: center;
+}
+
+.chat-input-wrapper .toolbar-icon.link-icon {
+  transform: rotate(90deg);
+  font-size: 24px;
+}
+
+.chat-input-wrapper .toolbar-icon.camera-icon {
+  font-size: 22px;
+}
+
+.chat-input-wrapper .toolbar-icon.mic-icon {
+  font-size: 20px;
+}
+
+.chat-input-wrapper .input-icons img:hover {
+  opacity: 1;
+}

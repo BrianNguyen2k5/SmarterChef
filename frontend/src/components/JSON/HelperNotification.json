@@ -1,0 +1,13 @@
+[
+    {
+        "key": "posted-recipes",
+        "title": "Posted Recipes",
+        "message": "Do you have any great recipes you want to share with the community? Join with us in this section. In here, you are not only able to share your own recipe, but you are also given the opportunity to vote for your favorite  recipes which are posted by other users just like you! For the record, the top 3 winner users’ recipe will  be awarded with the top 3 recipes being posted on our Hot Topic in Explore section of the web. Also, your recipes might be able to enter our Ranking of Explore section too! _ If you are interested in this, come and write your recipes now."
+    },
+
+    {
+        "key": "community-forum",
+        "title": "Community Forum",
+        "message": "Have something you want to share or ask other people? In this section, you can write every thought and question about a specific food, and connect with people in our cooking community."
+    }
+]

@@ -1,0 +1,63 @@
+:root {
+  --background: #ffffff;
+  --foreground: #000000;
+  --color-1: #71B85F;
+  --color-2: #DFF9D9;
+  --color-3: #FDFFF3;
+  --color-4: #FDEAD5;
+  --color-5: #F7B787;
+  --color-6: #F5F6EA;
+  --red-color: #BB271A;
+  --word-light-gray: #777;
+  --border-light-gray: #BBBBBB;
+  --footer-color: #395121;
+  --box-shadow-color: rgba(0, 0, 0, 0.25);
+  font-size: 16px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-josefin);
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: blue;
+  cursor: pointer;
+}
+
+.logo-size {
+  height: 2.5rem;
+  width: 2.5rem;
+}
+
+
+/* green button */
+.__green-button {
+  padding: 0.5rem 1.5rem;
+  border-radius: 20px;
+  border: solid 2px var(--color-1);
+  background-color: white;
+
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--color-1);
+  
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.__green-button:hover {
+  color: white;
+  background-color: var(--color-1);
+}

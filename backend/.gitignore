@@ -1,0 +1,5 @@
+node_modules/
+.env
+# /src/generated/prisma // nếu trong schema.prisma có dòng output
+
+/src/generated/prisma

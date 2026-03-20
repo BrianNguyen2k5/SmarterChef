@@ -1,0 +1,76 @@
+.account-posts {
+    background: var(--Color-bg-1, #F5F6EA);
+    min-height: 40vh;
+    padding: 2rem 0;
+    font-family: 'Josefin Sans';
+}
+
+.account-heading-title {
+    font-family: 'Poppins';
+    text-align: center;
+    font-weight: 700;
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.account-food-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.account-food-card {
+    display: flex;
+    background-color: #FFFFFF;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+    width: 100%;
+    height: 150px;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+}
+
+.account-food-img {
+    height: 100%;
+    width: 150px;
+    object-fit: cover;
+}
+
+.account-food-describe {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.account-food-detail p:first-child {
+    font-weight: bold;
+    margin-bottom: 0.2rem;
+}
+
+.account-food-rating {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+}
+
+.account-rating-count {
+    font-size: 0.85rem;
+    color: #555;
+}
+
+@media screen and (max-width: 905px) {
+    .account-food-container {
+        max-width: 600px;
+    }
+}
+
+.account-food-rating .account-stars-row {
+    gap: 1.2rem;
+}

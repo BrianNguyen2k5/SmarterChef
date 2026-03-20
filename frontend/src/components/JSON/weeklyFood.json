@@ -1,0 +1,23 @@
+[
+    {
+        "foodImg": "/Food4.webp",
+        "foodName": "Cheesy Zucchini Casserole",
+        "foodCreator": "By: Alexander",
+        "score": 5.0,
+        "numberRating": 558
+    },
+    {
+        "foodImg": "/Food5.webp",
+        "foodName": "Air Fryer Eggplant Parmesan",
+        "foodCreator": "By: William",
+        "score": 4.0,
+        "numberRating": 549
+    },
+    {
+        "foodImg": "/Food6.webp",
+        "foodName": "Chef John's Succotash",
+        "foodCreator": "By: John Mitzewich",
+        "score": 4.5,
+        "numberRating": 230
+    }
+]

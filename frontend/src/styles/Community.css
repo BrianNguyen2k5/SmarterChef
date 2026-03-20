@@ -1,0 +1,781 @@
+.Community {
+    font-family: var(--font-josefin);
+}
+
+.Community-header {
+    display: flex;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: white;
+    border-bottom: 1px solid #e5e5e5;
+    position: relative;
+}
+
+.Community-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    gap: 0.5rem;
+    flex: 1;
+    justify-content: flex-start;
+}
+
+.Community-header-text {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #4CAF50;
+    margin: 0;
+}
+
+.Community-navbar {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 2rem;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.Community-navbar-item {
+    position: relative;
+}
+
+.Community-navbar-link {
+    text-decoration: none;
+    color: #666;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    transition: color 0.3s ease;
+}
+
+.Community-navbar-item {
+    font-size: 1.25rem;
+}
+
+.Community-navbar-link {
+    font-weight: bold;
+}
+
+.Community-navbar-item:last-child .Community-navbar-link {
+    color: #4CAF50;
+    border-bottom: 2px solid #4CAF50;
+    border-radius: 0;
+}
+
+.logo {
+    width: 2.5rem;
+    height: 2.5rem;
+}
+
+/* Community content */
+.Community-content {
+    background: #71B85F;
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.Community-content-title1 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin: 0;
+}
+
+.Community-content-title2 {
+    font-size: 1rem;
+    font-weight: 400;
+    margin: 0;
+    opacity: 0.95;
+}
+
+.Community-content-bar {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    max-width: 600px;
+}
+
+.Community-content-bar-item.SearchBar {
+    position: relative;
+    width: 100%;
+    height: 2rem;
+}
+
+.Community-content-bar-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    padding-right: 3.5rem;
+    border: none;
+    border-radius: 2rem;
+    font-size: 0.8rem;
+    background: white;
+    color: #333;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    outline: none;
+    transition: box-shadow 0.3s ease;
+}
+
+.Community-content-bar-input:focus {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.Community-content-bar-input::placeholder {
+    color: #999;
+    font-style: italic;
+}
+
+.Community-content-bar-item.SearchBar::after {
+    position: absolute;
+    right: 1.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1rem;
+    color: #999;
+    pointer-events: none;
+}
+
+/* Community navbar right section */
+.Community-navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex: 0 0 auto;
+}
+
+.Community-notify-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 50%;
+    transition: background-color 0.3s ease;
+}
+
+.Community-notify-button:hover {
+    background-color: rgba(76, 175, 80, 0.1);
+}
+
+.Community-notify-icon {
+    font-size: 1.5rem;
+}
+
+/* Long đã sửa code ở đây: thêm text-decoration, color */
+.Community-user-section {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    /* bỏ gạch chân toàn bộ link */
+    color: inherit;
+}
+
+.Community-user-section:hover {
+    background-color: rgba(76, 175, 80, 0.1);
+}
+
+.Community-user-icon-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: #f0f0f0;
+    border-radius: 50%;
+}
+
+.Community-user-icon {
+    font-size: 1.25rem;
+}
+
+.Community-user-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.125rem;
+}
+
+.Community-user-name {
+    margin: 0;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #333;
+    line-height: 1.2;
+}
+
+.Community-user-role {
+    margin: 0;
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: #666;
+    line-height: 1.2;
+}
+
+
+.CommunityForumForm {
+    max-width: 60vw;
+    margin: 0 auto;
+}
+
+/* Community Forum Header */
+.CommunityForumForm-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background: #f5f5f5;
+    padding: 0.8rem 0;
+    border-radius: 0.5rem;
+    border: 1px solid #e1e5e9;
+    position: relative;
+    overflow: hidden;
+    background-color: var(--color-6);
+
+    /* background: url('data:image/svg+xml;utf8,<svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg"><path fill="%23f7f8ef" d="M0,160L60,144C120,128,240,96,360,112C480,128,600,192,720,186.7C840,181,960,107,1080,85.3C1200,64,1320,96,1380,112L1440,128L1440,0L1380,0C1320,0,1200,0,1080,0C960,0,840,0,720,0C600,0,480,0,360,0C240,0,120,0,60,0L0,0Z"></path></svg>') no-repeat center / cover; */
+    text-align: center;
+}
+
+.CommunityForumForm-header-text {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: #333;
+    margin: 0;
+    position: relative;
+    z-index: 1;
+    font-family: var(--font-josefin);
+}
+
+.CommunityForumForm-header-text::after {
+    content: '';
+    position: absolute;
+    width: 140%;
+    height: 1rem;
+    left: -20%;
+    bottom: 0.4rem;
+    background-color: var(--color-5);
+
+    z-index: -1;
+}
+
+.helper {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    transition: background-color 0.3s ease;
+}
+
+.helper:hover {
+    background-color: rgba(220, 53, 69, 0.1);
+}
+
+.helper-text {
+    font-size: 0.9rem;
+    color: #dc3545;
+    margin: 0;
+    font-weight: 500;
+}
+
+.helper-icon {
+    font-size: 1.125rem;
+    color: #dc3545;
+}
+
+/* Community Forum Form */
+.CommunityForumForm-your {
+    background: white;
+    border: 1px solid #e1e5e9;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    margin: 1rem 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.ForumForm-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.ForumForm-avatar {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.ForumForm-userName {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+.ForumForm-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.ForumForm-input-row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.ForumForm-input {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    border: 1px solid #bcbcbc;
+    border-radius: 0.375rem;
+    font-size: 1rem;
+    color: #333;
+    background: #f8f9fa;
+    outline: none;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+    box-sizing: border-box;
+}
+
+.ForumForm-input:focus {
+    border-color: #4CAF50;
+    background: white;
+}
+
+.ForumForm-input::placeholder {
+    color: #999;
+}
+
+.ForumForm-bottom {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.ForumForm-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.ForumForm-action-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 0.25rem;
+    font-size: 1.25rem;
+    transition: background-color 0.3s ease;
+}
+
+.ForumForm-action-button:hover {
+    background-color: #f0f0f0;
+}
+
+.ForumForm-submit-button {
+    background: #4CAF50;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 0.5rem 0.75rem;
+    border-radius: 50%;
+    font-size: 1.25rem;
+    transition: background-color 0.3s ease;
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ForumForm-submit-button:hover {
+    background: #45a049;
+}
+
+/* Community Forum Form - Posted */
+.CommunityForumForm-posted {
+    background: white;
+    border: 1px solid #e1e5e9;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    margin: 1rem 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.ForumForm-posted-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.ForumForm-posted-avatar {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.ForumForm-posted-userInfo {
+    display: flex;
+    justify-content: space-between; /* đẩy 2 phần tử ra 2 bên */
+    width: 100%; /* cần có width để space-between hoạt động */
+    align-items: center;
+}
+
+.ForumForm-posted-userName {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.ForumForm-posted-date {
+    font-size: 0.875rem;
+    color: #666;
+    justify-content: flex-end;
+}
+
+.ForumForm-posted-content {
+    margin-bottom: 1rem;
+}
+
+.ForumForm-posted-text {
+    font-size: 1rem;
+    color: #333;
+    margin: 0 0 1rem 0;
+    line-height: 1.5;
+}
+
+.ForumForm-posted-image {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.ForumForm-posted-reactions {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.ForumForm-reaction-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem;
+    border-radius: 0.25rem;
+    transition: background-color 0.3s ease;
+}
+
+.ForumForm-reaction-button:hover {
+    background-color: #f0f0f0;
+}
+
+.reaction-icon {
+    font-size: 1.125rem;
+}
+
+.reaction-count {
+    font-size: 0.875rem;
+    color: #666;
+}
+
+/* Comments Section - Indented */
+.ForumForm-posted-comments {
+    border-top: 1px solid #e1e5e9;
+    padding-top: 1rem;
+    margin-left: 2rem;
+    /* Thụt lề vào trong */
+}
+
+.ForumForm-comment {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.ForumForm-comment-avatar {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.ForumForm-comment-content {
+    flex: 1;
+}
+
+.ForumForm-comment-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.875rem;
+}
+
+.ForumForm-comment-userName {
+    font-weight: 600;
+    color: #333;
+}
+
+.ForumForm-comment-arrow {
+    color: #333;
+}
+
+.ForumForm-comment-targetUser {
+    font-weight: 600;
+    color: #4CAF50;
+}
+
+.ForumForm-comment-date {
+    color: #666;
+    margin-left: auto;
+}
+
+.ForumForm-comment-text {
+    font-size: 0.9rem;
+    color: #333;
+    margin: 0 0 0.5rem 0;
+    line-height: 1.4;
+}
+
+.ForumForm-comment-link {
+    color: #4CAF50;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.ForumForm-comment-reactions {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.ForumForm-comment-reaction {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.25rem;
+    border-radius: 0.25rem;
+    font-size: 0.8rem;
+    transition: background-color 0.3s ease;
+}
+
+.ForumForm-comment-reaction:hover {
+    background-color: #f0f0f0;
+}
+
+.ForumForm-see-more {
+    display: block;
+    margin: 0 auto;
+}
+
+.ForumForm-see-more:hover {
+    color: #45a049;
+}
+
+/* Community Forum Section with curved background */
+.Community-forum {
+    position: relative;
+    background: white;
+}
+
+.Community-forum::before {
+    content: '';
+    position: absolute;
+    top: -30px;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background: #f5f5f5;
+    border-radius: 0 0 50% 50%;
+    z-index: -1;
+}
+
+/* Community Posted Recipes Section */
+.Community-posted-recipes {
+    max-width: 60vw;
+    margin: 0 auto;
+    padding: 2rem 0;
+}
+
+/* Post Your Recipe Section */
+.Community-post-your-recipe {
+    background: white;
+    border: 1px solid #e1e5e9;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.Community-post-your-recipe-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 2rem;
+}
+
+.post-recipe-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.post-recipe-avatar {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.post-recipe-name {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+.post-recipe-text {
+    font-size: 0.95rem;
+    color: #666;
+    margin: 0 0 1.5rem 0;
+    line-height: 1.5;
+}
+
+.post-recipe-button {
+    background: #4CAF50;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 0.75rem 1.5rem;
+    border-radius: 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.post-recipe-button:hover {
+    background: #45a049;
+}
+
+/* Other Users Recipes Section */
+.Community-other-recipes {
+    width: 50rem;
+    margin-bottom: 2rem;
+}
+
+/* Community Other Content Layout */
+.Community-other-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin: 0 auto;
+    margin-bottom: 2rem;
+    width: 60%;
+}
+
+/* Left column for first 3 small cards */
+.Community-other-content .small-cards-column {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* Right column for large card */
+.Community-other-content .large-card-column {
+    display: flex;
+}
+
+/* Card containers */
+.other-recipe-card.small-card,
+.other-recipe-card.large-card {
+    display: flex;
+    flex-direction: row;
+    background: white;
+    border: 1px solid #e1e5e9;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.other-recipe-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.other-recipes-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.recipes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Tối đa 3 cột */
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.recipe-card {
+    background-color: var(--color-4);
+    border-radius: 30px;
+    width: 100%;
+    height: 21rem;
+    cursor: pointer;
+}
+
+.recipe-card img {
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    height: 10rem;
+    width: 100%;
+    object-fit: cover;
+}
+
+.recipe-card:hover {
+    background-color: var(--color-5);
+}
+
+/* See More Button */
+.Community-see-more {
+    padding: 0.5rem 1rem;
+    margin-top: -1rem;
+    background-color: white;
+    color: var(--color-1);
+    font-weight: bold;
+    border: solid 2px var(--color-1);
+    border-radius: 30px;
+    
+    transition: all 0.2s ease;
+    cursor: pointer;
+    display: block;
+    margin: -1rem auto 0 auto;
+}
+
+.Community-see-more:hover {
+    background-color: var(--color-1);
+    color: white;
+}

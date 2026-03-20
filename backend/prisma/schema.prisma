@@ -1,0 +1,223 @@
+generator client {
+  provider = "prisma-client-js"
+  binaryTargets = ["native", "debian-openssl-1.1.x", "debian-openssl-3.0.x"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model LoaiND {
+  LoaiND    Int         @id
+  TenLoaiND String
+  nguoiDung NguoiDung[]
+}
+
+model NguoiDung {
+  MaND              Int                 @id
+  TenND             String
+  Mail              String
+  MatKhau           String
+  LoaiND            Int
+  TrangThai         String?
+  Avatar            String?
+  MoTaCaNhan        String?
+  NgayDangKy        DateTime
+  OnlineMoiNhat     DateTime?
+  SoDT              String?
+  baiViet           BaiVietForum[]      @relation("NguoiViet")
+  baoCaoVPMonAn     BaoCaoViPhamMonAn[]
+  chatbox           Chatbox[]
+  lichSuChat        LichSuChat[]
+  lichSuDanhGia     LichSuDanhGia[]
+  lichSuTimKiem     LichSuTimKiem[]
+  monAn             MonAn[]
+  monAnLuu          MonAnLuu[]
+  loaiND            LoaiND              @relation(fields: [LoaiND], references: [LoaiND])
+  baiThich          ThichBaiViet[]
+  thongBaoNDung     ThongBaoND[]        @relation("ThongBaoNguoiDung")
+  thongBaoNGui      ThongBaoND[]        @relation("ThongBaoNguoiGui")
+  baoCaoVPCongDong  ViPhamCongDong[]
+  biBaoCaoVPDanhGia ViPhamDanhGiaMA[]   @relation("NguoiBiDanhGia")
+  baoCaoVPDanhGia   ViPhamDanhGiaMA[]   @relation("NguoiBaoCaoDG")
+}
+
+model LichSuTimKiem {
+  MaTimKiem      Int       @id
+  MaND           Int
+  NgayTimKiem    DateTime
+  NoiDungTimKiem String
+  nguoiDung      NguoiDung @relation(fields: [MaND], references: [MaND])
+}
+
+model ThongBaoND {
+  MaTinNhan      Int       @id
+  MaND           Int
+  MaNguoiGui     Int
+  NgayGuiTin     DateTime
+  NoiDungTinNhan String
+  SeenTin        Boolean
+  nguoiNhan      NguoiDung @relation("ThongBaoNguoiDung", fields: [MaND], references: [MaND])
+  nguoiGui       NguoiDung @relation("ThongBaoNguoiGui", fields: [MaNguoiGui], references: [MaND])
+}
+
+model BaoCaoViPhamMonAn {
+  MaNguoiBaoCao Int
+  MaMonAn       Int
+  LoaiViPham    String
+  NgayBaoCao    DateTime
+  GhiChu        String?
+  monAn         MonAn     @relation(fields: [MaMonAn], references: [MaMonAn])
+  nguoiDung     NguoiDung @relation(fields: [MaNguoiBaoCao], references: [MaND])
+
+  @@id([MaNguoiBaoCao, MaMonAn])
+}
+
+model ViPhamCongDong {
+  MaNguoiBaoCao Int
+  MaBaiViet     Int
+  LoaiViPham    String
+  NgayBaoCao    DateTime
+  GhiChu        String?
+  baiViet       BaiVietForum @relation(fields: [MaBaiViet], references: [MaBaiViet])
+  nguoiDung     NguoiDung    @relation(fields: [MaNguoiBaoCao], references: [MaND])
+
+  @@id([MaNguoiBaoCao, MaBaiViet])
+}
+
+model ViPhamDanhGiaMA {
+  MaNguoiBaoCao  Int
+  MaND           Int
+  MaMonAn        Int
+  LoaiViPham     String
+  NgayBaoCao     DateTime
+  GhiChu         String?
+  monAn          MonAn     @relation(fields: [MaMonAn], references: [MaMonAn])
+  nguoiBiDanhGia NguoiDung @relation("NguoiBiDanhGia", fields: [MaND], references: [MaND])
+  nguoiBaoCao    NguoiDung @relation("NguoiBaoCaoDG", fields: [MaNguoiBaoCao], references: [MaND])
+
+  @@id([MaNguoiBaoCao, MaND, MaMonAn])
+}
+
+model Chatbox {
+  MaChatbox      Int          @id
+  MaND           Int
+  NgayTao        DateTime
+  TruyCapMoiNhat DateTime?
+  nguoiDung      NguoiDung    @relation(fields: [MaND], references: [MaND])
+  lichSuChat     LichSuChat[]
+}
+
+model LichSuChat {
+  MaChatbox Int
+  MaND      Int
+  STTChat   Int
+  NdungChat String
+  chatbox   Chatbox   @relation(fields: [MaChatbox], references: [MaChatbox])
+  nguoiDung NguoiDung @relation(fields: [MaND], references: [MaND])
+
+  @@id([MaChatbox, MaND, STTChat])
+}
+
+model LoaiThucAn {
+  MaLoaiTA        Int               @id
+  TenLoaiTA       String
+  monAN_loaiMonAn MonAn_LoaiMonAn[]
+}
+
+model MonAn {
+  MaMonAn         Int                 @id
+  TenMonAn        String
+  TgiaMonAn       Int
+  MoTaNgan        String?
+  NgayDang        DateTime
+  TgianNau        Int
+  SoSao           Int
+  TrangThai       String?
+  HinhAnh1        String?
+  HinhAnh2        String?
+  HinhAnh3        String?
+  baoCaoMonAn     BaoCaoViPhamMonAn[]
+  huongDanNauAn   HuongDanNauAn[]
+  lichSuDanhGia   LichSuDanhGia[]
+  nguoiDung       NguoiDung           @relation(fields: [TgiaMonAn], references: [MaND])
+  monAnLuu        MonAnLuu[]
+  monAN_loaiMonAn MonAn_LoaiMonAn[]
+  nguyenLieu      NguyenLieu[]
+  viPhamDanhGiaMA ViPhamDanhGiaMA[]
+}
+
+model MonAn_LoaiMonAn {
+  MaMonAn    Int
+  MaLoaiTA   Int
+  loaiThucAn LoaiThucAn @relation(fields: [MaLoaiTA], references: [MaLoaiTA])
+  monAn      MonAn      @relation(fields: [MaMonAn], references: [MaMonAn])
+
+  @@id([MaMonAn, MaLoaiTA])
+}
+
+model NguyenLieu {
+  STTNL     Int
+  MaMonAn   Int
+  TenNL     String
+  SoLuong   Float
+  DonViTinh String
+  monAn     MonAn  @relation(fields: [MaMonAn], references: [MaMonAn])
+
+  @@id([STTNL, MaMonAn])
+}
+
+model HuongDanNauAn {
+  MaMonAn   Int
+  MaBuoc    Int
+  NdungBuoc String
+  monAn     MonAn  @relation(fields: [MaMonAn], references: [MaMonAn])
+
+  @@id([MaMonAn, MaBuoc])
+}
+
+model LichSuDanhGia {
+  MaMonAn      Int
+  MaND         Int
+  NgayDanhGia  DateTime
+  SoSaoDanhGia Int
+  NhanXet      String?
+  monAn        MonAn     @relation(fields: [MaMonAn], references: [MaMonAn])
+  nguoiDung    NguoiDung @relation(fields: [MaND], references: [MaND])
+
+  @@id([MaMonAn, MaND])
+}
+
+model MonAnLuu {
+  MaND      Int
+  MaMonAn   Int
+  NgayLuu   DateTime
+  monAn     MonAn     @relation(fields: [MaMonAn], references: [MaMonAn])
+  nguoiDung NguoiDung @relation(fields: [MaND], references: [MaND])
+
+  @@id([MaND, MaMonAn])
+}
+
+model BaiVietForum {
+  MaBaiViet      Int              @id
+  MaNguoiViet    Int
+  NgayViet       DateTime
+  MaBaiTraLoi    Int?
+  NoiDungViet    String
+  TrangThai      String?
+  baiTraLoi      BaiVietForum?    @relation("TraLoi", fields: [MaBaiTraLoi], references: [MaBaiViet])
+  cauHoi         BaiVietForum[]   @relation("TraLoi")
+  nguoiViet      NguoiDung        @relation("NguoiViet", fields: [MaNguoiViet], references: [MaND])
+  thichBaiViet   ThichBaiViet[]
+  viPhamCongDong ViPhamCongDong[]
+}
+
+model ThichBaiViet {
+  MaBaiViet    Int
+  MaND         Int
+  baiVietForum BaiVietForum @relation(fields: [MaBaiViet], references: [MaBaiViet])
+  nguoiDung    NguoiDung    @relation(fields: [MaND], references: [MaND])
+
+  @@id([MaBaiViet, MaND])
+}

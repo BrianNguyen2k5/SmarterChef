@@ -1,0 +1,16 @@
+[
+    {
+        "foodImg": "/FoodSnap.png",
+        "foodName": "Snap Pea, Tofu and Herb Salad With Spicy Peanut Sauce",
+        "foodCreator": "By: Brian Nguyen",
+        "score": 4.1,
+        "numberRating": 2049
+    },
+    {
+        "foodImg": "/FoodSorbet.png",
+        "foodName": "Heirloom Tomato Sorbet",
+        "foodCreator": "By: Brian Nguyen",
+        "score": 0.0,
+        "numberRating": 0
+    }
+]

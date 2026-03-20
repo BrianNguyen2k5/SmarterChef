@@ -1,0 +1,47 @@
+/* Container */
+.Helpernotification {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  width: 70vw;
+  margin: 1rem auto;
+  text-align: center;
+  position: relative;
+  font-family: var(--font-josefin);
+}
+
+/* Title */
+.Helper-Title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #4CAF50; /* xanh lá */
+  margin-bottom: 1.25rem;
+  text-transform: uppercase;
+}
+
+/* Message */
+.Helper-Message {
+  font-size: 1rem;
+  color: #222;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+/* Button */
+.Helper-Button {
+  background: none;
+  border: none;
+  color: #1e90ff; /* xanh dương */
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  position: absolute;
+  bottom: 1rem;
+  right: 1.5rem;
+  transition: color 0.2s ease;
+}
+
+.Helper-Button:hover {
+  color: #005ecb; /* xanh đậm hơn khi hover */
+}

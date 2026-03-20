@@ -1,0 +1,37 @@
+[
+	{
+		"MaTinNhan": 1,
+		"MaND": 1,
+		"NgayGuiTin": "10/08/2025",
+		"NoiDungTin": "Sign up successfully! Hey there Brian Nguyen. It’s great to see you for the first time!",		
+		"SeenTin": false
+	},
+	{
+		"MaTinNhan": 2,
+		"MaND": 1,
+		"NgayGuiTin": "12/08/2025",
+		"NoiDungTin": "Your request for the recipe of \"Snap Pea, Tofu and Herb Salad With Spicy Peanut Sauce\" has been accepted",
+		"SeenTin": true
+	},
+	{
+		"MaTinNhan": 3,
+		"MaND": 1,
+		"NgayGuiTin": "19/08/2025",
+		"NoiDungTin": "A person named KhanhChung has left a comment for your recipe \"Snap Pea, Tofu and Herb Salad With Spicy Peanut Sauce\"",
+		"SeenTin": true
+	},
+	{
+		"MaTinNhan": 4,
+		"MaND": 1,
+		"NgayGuiTin": "19/08/2025",
+		"NoiDungTin": "Your request for the recipe of \"Heirloom Tomato Sorbet\" has been accepted.",
+		"SeenTin": true
+	},
+	{
+		"MaTinNhan": 4,
+		"MaND": 1,
+		"NgayGuiTin": "24/08/2025",
+		"NoiDungTin": "KhanhChung user just answers your comments in \"a post\"",
+		"SeenTin": true
+	}
+]
